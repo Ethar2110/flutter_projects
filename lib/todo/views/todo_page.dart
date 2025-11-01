@@ -1,11 +1,13 @@
-import 'package:cubit1/cubit/counter.cubit.dart';
-import 'package:cubit1/cubit/counter.state.dart';
-import 'package:cubit1/repository/todo_reprository.dart';
+
 import 'package:cubit1/todo/cubit2/todo_cubit.dart';
 import 'package:cubit1/todo/cubit2/todo_state.dart';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+
+import '../../counter/cubit/counter.cubit.dart';
+import '../../counter/cubit/counter.state.dart';
+import '../repository/todo_reprository.dart';
 
 class Count extends StatelessWidget {
   const Count({super.key});

@@ -1,4 +1,6 @@
-import 'package:cubit1/model/todo.dart';
+
+
+import '../repository/model/todo.dart';
 
 
 

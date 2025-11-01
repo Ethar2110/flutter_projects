@@ -1,5 +1,5 @@
 import 'package:http/http.dart' as http;
-import 'package:cubit1/model/todo.dart';  // your model file
+import 'model/todo.dart';  // your model file
 
 class TodoRepository {
   Future<List<Tododata>> getAll() async {
